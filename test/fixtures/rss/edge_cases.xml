@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:it="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:c="http://purl.org/rss/1.0/modules/content/"
+     xmlns:p2="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Edge Cases Show</title>
+    <it:author>Alternate Prefix Host</it:author>
+    <item>
+      <title>No GUID, Relative Enclosure, Invalid Date</title>
+      <pubDate>not-a-real-date</pubDate>
+      <c:encoded><![CDATA[<p>Extended notes via custom prefix.</p>]]></c:encoded>
+      <enclosure url="/audio/ep-rel.mp3" />
+      <it:duration>1:05:10</it:duration>
+      <it:image href="/art/ep-rel.png" />
+      <p2:chapters url="/chapters/ep-rel.json" />
+    </item>
+    <item>
+      <title>Missing Enclosure Should Skip</title>
+      <guid>no-enclosure</guid>
+    </item>
+    <item>
+      <title>Numeric Seconds Duration</title>
+      <enclosure url="https://edge.example/ep2.m4a" type="audio/mp4" />
+      <it:duration>1845</it:duration>
+      <pubDate>2026-12-10T12:00:00Z</pubDate>
+    </item>
+  </channel>
+</rss>

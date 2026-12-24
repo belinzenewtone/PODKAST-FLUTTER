@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Signal Path</title>
+    <link>https://signalpath.example/</link>
+    <description><![CDATA[<p>Long conversations about infrastructure.</p><script>alert(1)</script>]]></description>
+    <language>en-us</language>
+    <itunes:author>Marta Okonkwo</itunes:author>
+    <itunes:image href="https://cdn.signalpath.example/cover.jpg" />
+    <itunes:category text="Technology" />
+    <item>
+      <title>The last mile is the whole mile</title>
+      <guid>ep-001</guid>
+      <pubDate>Tue, 16 Dec 2026 08:30:00 +0000</pubDate>
+      <description>Plain summary</description>
+      <content:encoded><![CDATA[<p>Rich <strong>notes</strong> with 01:23 timestamp.</p><script>evil()</script>]]></content:encoded>
+      <enclosure url="https://cdn.signalpath.example/ep1.mp3" length="45123456" type="audio/mpeg" />
+      <itunes:duration>47:42</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>14</itunes:episode>
+      <podcast:chapters url="https://cdn.signalpath.example/ep1-chapters.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Duplicate GUID should be ignored</title>
+      <guid>ep-001</guid>
+      <enclosure url="https://cdn.signalpath.example/ep1-dup.mp3" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

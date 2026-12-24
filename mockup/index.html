@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Podcasts — design mockup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- THESIS: a listening desk — the current episode is the object; chrome recedes. Refuse dashboard card grids and marketing chrome.
+       OWN-WORLD: Alabaster #F5F2EC / Charcoal #12110F / Vermilion #D9481F, 8pt rhythm, 20/32 gutters, hairline cards, Georgia titles, system sans body.
+       STORY: open, resume, move through shows, keep everything on device.
+       FIRST VIEWPORT: greeting + Listen, continue row, show rail, new episodes. Play sits on the continue row and in the player.
+       FORM: incumbent Flutter editorial system, redesigned as a full-window HTML prototype. Seed: established tokens.
+       FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance. -->
+  <div class="app" id="app">
+    <div class="workspace">
+      <aside class="sidebar" aria-label="Primary">
+        <div class="brand">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="11" r="3.2" stroke="currentColor" stroke-width="1.7"/><path d="M7.2 15.4a6.2 6.2 0 0 1 9.6 0M5 18.2a9.4 9.4 0 0 1 14 0" stroke="var(--accent)" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <strong>Podcasts</strong>
+        </div>
+        <nav class="nav" id="side-nav"></nav>
+        <button class="search-hint" type="button" data-go="discover"><b>Ctrl+K</b> to search</button>
+      </aside>
+
+      <main class="main" id="main"></main>
+
+      <aside class="np-panel" id="np-panel" aria-label="Now playing"></aside>
+    </div>
+
+    <div class="desktop-player" id="desktop-player"></div>
+  </div>
+
+  <div class="mini" id="mini"></div>
+  <nav class="tabbar" id="tabbar" aria-label="Primary"></nav>
+  <div class="np" id="np-mobile"></div>
+  <div class="sheet" id="sheet"></div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="onboard-screen" id="onboard" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
